@@ -132,7 +132,7 @@ VPS (`178.105.208.56`, `/opt/knyha-platform`) — спільний сервер,
    ```
 
 Далі всі ручні SSH-команди до цього проєкту (діагностика контейнерів,
-перевірка логів — див. `CLAUDE.md`) виконувати через `ssh knyha ...`.
+перевірка логів — див. `CLAUDE.md`, розділ «Правила деплою на VPS») виконувати через `ssh knyha ...`.
 
 > Автодеплой з GitHub Actions (`deploy.yml`) використовує **окремий** ключ
 > зі `secrets.SSH_PRIVATE_KEY` в GitHub — до нього це не стосується, він
@@ -167,16 +167,17 @@ fix/<id>-name  — баг-фікс (від dev)
 7. E2E-тести (той самий CI, job `e2e`) ганяються вже
    проти прод-URL https://ulit.render.ua, а не проти localhost
 8. Перевіряєш результат живого деплою на VPS
-   (docker logs knyha-api / knyha-web, див. CLAUDE.md → журнал проблем)
+   (docker logs knyha-api / knyha-web, див. docs/dev/decisions/ → журнал проблем)
 ```
 
 **Важливо:**
 - Auto-deploy спрацьовує тільки на `main` (branches: `[main]` у
   `deploy.yml`), і тільки якщо CI пройшло успішно.
 - `dev` та `feat/*` гілки проходять лише CI (lint/typecheck/unit), без деплою.
-- Детальні команди деплою, діагностика контейнерів і журнал вирішених
-  production-проблем — у `CLAUDE.md` (розділи "Правила деплою на VPS" і
-  "Журнал вирішених проблем").
+- Правила деплою і діагностика контейнерів — у `CLAUDE.md` (розділ
+  "Правила деплою на VPS"); команди деплою — у `docs/dev/DEPLOY.md`;
+  журнал вирішених production-проблем — у `docs/dev/decisions/`
+  (індекс номерів — і там, і в кінці `CLAUDE.md`).
 
 ---
 
@@ -229,7 +230,9 @@ NEXT_PUBLIC_API_URL="http://localhost:3001"
 
 | Файл | Опис |
 |------|------|
-| [`CLAUDE.md`](./CLAUDE.md) | Архітектура, стек, схема БД, API routes — для Claude Code |
+| [`PROJECT.md`](./PROJECT.md) | Де ми зараз і що наступне — короткий покажчик, читати першим |
+| [`CLAUDE.md`](./CLAUDE.md) | Правила для Claude Code + індекс журналу проблем |
+| [`docs/dev/`](./docs/dev/) | Довідка для розробки: архітектура й стек, схема БД, API, деплой, журнал рішень (`decisions/`) |
 | [`docs/ALPHA-SPRINTS.md`](./docs/ALPHA-SPRINTS.md) | Порядок спринтів до виходу з альфи (наступний — спринт 2) |
 | [`docs/TASKS.md`](./docs/TASKS.md) | Повний бэклог задач по фазах розробки (постійно росте, зараз — за 20 фаз) |
 | [`docs/TECHNICAL-DECISIONS.md`](./docs/TECHNICAL-DECISIONS.md) | Wiki рішень: юридика, договір з автором, дистрибуція |
