@@ -51,3 +51,10 @@ docker-compose.override.yml
 # tmp
 /tmp/
 .playwright-mcp/
+
+# stray screenshots/images in the repo root (design images live in docs/design/)
+/*.png
+/*.jpg
+/*.jpeg
+/*.gif
+/*.webp

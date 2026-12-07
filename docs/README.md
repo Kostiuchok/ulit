@@ -20,7 +20,7 @@
 | [publishing/](./publishing/) | Видавнича довідка: ISBN/УДК, Книжкова палата, Amazon KDP, вимоги друкарні, глосарій конструкції книги |
 | [specs/](./specs/) | Технічні завдання на великі фічі (T-2057 — рендер книги, T-2060 — «Вихідні дані») |
 | [testing/](./testing/) | Чеклісти ручного тестування, роадмап тестів, аудити |
-| [design/](./design/) | Прототип `knyha-complete.html` (24 екрани), вайрфрейми й стилі обкладинок `dashboard-ui/` |
+| [design/](./design/) | Прототип `knyha-complete.html` (24 екрани), вайрфрейми й стилі обкладинок `dashboard-ui/`, окремі скріншоти `screenshots/` |
 | [research/](./research/) | Дослідження Ridero (як зроблено в них) і відкриті питання за ним |
 | [dev/](./dev/) | Довідка для розробки: [ARCHITECTURE.md](./dev/ARCHITECTURE.md) (стек, структура, процес публікації, карта прототипу), [SCHEMA.md](./dev/SCHEMA.md), [API.md](./dev/API.md), [DEPLOY.md](./dev/DEPLOY.md), [GITSETUP.md](./dev/GITSETUP.md) (git і VPS); журнал рішень і прод-проблем по місяцях — [decisions/](./dev/decisions/README.md) |
 | [ulit-reference/](./ulit-reference/) | Збережені сторінки Ridero — лише візуальний референс, код звідти не копіюється |
