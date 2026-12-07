@@ -38,10 +38,11 @@ knyha-platform/
 │   ├── docker-compose.prod.yml
 │   └── nginx/
 ├── docs/
-│   ├── knyha-complete.html   # Повний прототип (24 екрани)
+│   ├── design/knyha-complete.html   # Повний прототип (24 екрани)
 │   ├── TECHNICAL-DECISIONS.md
 │   └── TASKS.md
 ├── CLAUDE.md
+├── PROJECT.md
 ├── turbo.json
 └── package.json
 ```

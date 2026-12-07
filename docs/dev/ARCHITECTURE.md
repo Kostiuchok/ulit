@@ -124,7 +124,7 @@ knyha-platform/
 │   ├── brand/  legal/  publishing/  research/  specs/  testing/  dev/
 │   ├── design/                      # knyha-complete.html (прототип), dashboard-ui/ (вайрфрейми)
 │   └── ulit-reference/              # лише візуальний референс (правило 13)
-├── CLAUDE.md                        # ← цей файл
+├── CLAUDE.md                        # ← правила для Claude Code (довідка — docs/dev/)
 ├── turbo.json
 └── package.json
 ```
