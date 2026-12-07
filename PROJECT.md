@@ -35,4 +35,4 @@
 - [`docs/TECHNICAL-DECISIONS.md`](./docs/TECHNICAL-DECISIONS.md) — чому так (юридика, дистрибуція, договір).
 - [`docs/README.md`](./docs/README.md) — зміст усієї документації.
 - [`docs/dev/`](./docs/dev/) — довідка для розробки (архітектура, схема, API, деплой) і [журнал рішень](./docs/dev/decisions/README.md).
-- [`docs/TASKS.md`](./docs/TASKS.md) — беклог відкритих фаз; закриті — у [`docs/dev/tasks-archive/`](./docs/dev/tasks-archive/phases-closed.md).
+- [`docs/TASKS.md`](./docs/TASKS.md) — беклог відкритих фаз; закрите — у `docs/dev/tasks-archive/` ([закриті фази](./docs/dev/tasks-archive/phases-closed.md), [закрите з фаз Ridero](./docs/dev/tasks-archive/ridero-closed.md)).

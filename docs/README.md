@@ -8,7 +8,7 @@
 |---|---|
 | [ALPHA-SPRINTS.md](./ALPHA-SPRINTS.md) | Що робимо зараз — спринти до виходу з альфи |
 | [ALPHA-READINESS.md](./ALPHA-READINESS.md) | Звіт і чекліст готовності до альфи |
-| [TASKS.md](./TASKS.md) | Беклог: лише фази з відкритими пунктами (закриті — у [dev/tasks-archive/](./dev/tasks-archive/phases-closed.md)) |
+| [TASKS.md](./TASKS.md) | Беклог: лише фази з відкритими пунктами (закрите — у [dev/tasks-archive/](./dev/tasks-archive/): `phases-closed.md` — закриті фази, `ridero-closed.md` — закрите з фаз Ridero) |
 | [TECHNICAL-DECISIONS.md](./TECHNICAL-DECISIONS.md) | Чому прийняті технічні й бізнес-рішення |
 
 ## Папки
