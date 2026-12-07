@@ -1,5 +1,7 @@
 # Документація ULIT — зміст
 
+**Порядок читання на старті задачі:** [`PROJECT.md`](../PROJECT.md) (де ми зараз, що наступне) → [`CLAUDE.md`](../CLAUDE.md) (QUICK RESUME і правила) → [ALPHA-READINESS.md](./ALPHA-READINESS.md) / [ALPHA-SPRINTS.md](./ALPHA-SPRINTS.md) → спеки саме цієї задачі. `TASKS.md`, архіви й журнал рішень цілком наперед не читати.
+
 ## Робочі файли (у корені)
 
 | Файл | Що в ньому |
